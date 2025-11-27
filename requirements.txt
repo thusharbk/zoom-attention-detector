@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pandas
+mediapipe
+deepface
+tensorflow>=2.16.1
+keras>=3.0.0
+protobuf<5
+streamlit
